@@ -22,7 +22,6 @@
 | HMIIC     | ![1024_HMIIC](https://user-images.githubusercontent.com/80266866/201499215-f032544b-f853-41e8-8fe5-31c652cd03c1.jpg) |                                                                                                                         |
 
 ## Sentinel
-### Example images:
 ![arctic](https://user-images.githubusercontent.com/80266866/201498892-283b12ef-b448-437f-980d-e618c0e0616a.png)
 ![caribic](https://user-images.githubusercontent.com/80266866/201498896-5d700ee0-d09c-4b0b-b0ed-52fcd22ad8c4.png)
 ![desert](https://user-images.githubusercontent.com/80266866/201498897-d62af3f4-318f-4c11-80fc-9d91da47911b.png)
