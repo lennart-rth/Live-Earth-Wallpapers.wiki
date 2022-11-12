@@ -1,8 +1,8 @@
-# How to read/write the `config.yml` file
+# The `config.yml` file
 
-# Overview over all supported Satellites.
+# Supported Satellites.
 
-## Geosationary Satellites
+## Geostaionary Satellites
 
 | Satellite   | natural_color                                                                                                                       | geocolor                                                                                                                       |
 |-------------|-------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
