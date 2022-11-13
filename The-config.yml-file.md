@@ -58,3 +58,16 @@ planets:
 | longitude | The longitude of the position the image is centered around. |
 
 # A few Example Files and its images
+```
+settings:
+  width: 1920
+  height: 1080
+  bg-color: "#000000"
+
+planets:
+  meteosat-11:
+    x: 960
+    y: 540
+    size: 1040
+    color: natural_color
+```
