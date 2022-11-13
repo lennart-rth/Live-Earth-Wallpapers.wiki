@@ -22,11 +22,13 @@ planets:
 * The `settings` Block specifies the global settings for your wallpaper.\
 + `bg-color` is a hex string and needs to be in quotation marks.
 
-### Plantes block
+### Planets block
 * All displayed images are listed here.
-* Each satellite image consist of its own block. The name of the block specifies the satellites.  
+* Each satellite image consist of its own block. The name of the block specifies the satellite source.  
 * To see a list of all available satellites and their exact names, go to [Supported Satellites](#Supported-Satellites)
 * Each satellite has its individual set of parameters.
+* **Coordinate System (0,0) is in the Top Left Corner and positive values go Down/Right!**
+* **Pixel Coordinates for planet positioning is always refers to the center of the planet!**
 
 #### Meteosat, Goes, Himawari
 | name  | description                                                                 |
