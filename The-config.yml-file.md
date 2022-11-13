@@ -57,7 +57,8 @@ planets:
 | latitude  | The latitude of the position the image is centered around.  |
 | longitude | The longitude of the position the image is centered around. |
 
-# A few Example Files and its images
+# A few Example Files and its images, also featured in the Readme.
+### config1.yml:
 ```
 settings:
   width: 1920
@@ -70,4 +71,38 @@ planets:
     y: 540
     size: 1040
     color: natural_color
+```
+### config2.yml:
+```
+settings:
+  width: 1920
+  height: 1080
+  bg-color: "#000000"
+
+planets:
+  goes-16:
+    x: 960
+    y: 540
+    size: 1040
+    color: geocolor
+```
+### config3.yml
+```
+settings:
+  width: 1920
+  height: 1080
+  bg-color: "#000000"
+
+planets:
+  meteosat-11:
+    x: 1200
+    y: 540
+    size: 300
+    color: natural_color
+    
+  sdo:
+    x: -200
+    y: 540
+    size: 1400
+    bandwidth: "0304"
 ```
