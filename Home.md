@@ -58,7 +58,7 @@ planets:
 | latitude  | The latitude of the position the image is centered around.  |
 | longitude | The longitude of the position the image is centered around. |
 
-## A few Example Files
+## A few Example Files and its images
 
 
 # Supported Satellites.
