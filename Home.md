@@ -1,8 +1,67 @@
 # The `config.yml` file
+* You can customize your wallpaper composition to your needs and taste by writing your own `config.yml` file.
+* Pass your own script to the program by adding the -c flag to the program call.
+## Example config file:
+
+```
+settings:
+  width: 1920
+  height: 1080
+  bg-color: "#000000"
+
+planets:
+  meteosat-11:
+    x: 960
+    y: 540
+    size: 1060
+    color: natural_color
+```
+**The Tab width must be 2 spaces!**
+
+### Settings block
+* The `settings` Block specifies the global settings for your wallpaper.\
++ `bg-color` is a hex string and needs to be in quotation marks.
+
+### Plantes block
+* All displayed images are listed here.
+* Each satellite image consist of its own block. The name of the block specifies the satellites.  
+* To see a list of all available satellites and their exact names, go to [Supported Satellites](#Supported-Satellites)
+* Each satellite has its individual set of parameters.
+
+#### Meteosat, Goes, Himawari
+| name  | description                                                                 |
+|-------|-----------------------------------------------------------------------------|
+| x     | The Image`s position along the x axis.                                      |
+| y     | The Image`s position along the y axis.                                      |
+| size  | The size in pixel of one image side (Images are quadratic)                  |
+| color | The Color composite Product. Choose between "natural_color" and "geocolor". |
+
+#### SDO
+| name      | description                                                                           |
+|-----------|---------------------------------------------------------------------------------------|
+| x         | The Image`s position along the x axis.                                                |
+| y         | The Image`s position along the y axis.                                                |
+| size      | The size in pixel of one image side (Images are quadratic)                            |
+| bandwidth | The bandwidth Channel. Choose between "0171", "0171pfss", "0304", "0304pfss", "HMIIC. |
+
+#### Sentinel
+
+| name      | description                                                 |
+|-----------|-------------------------------------------------------------|
+| x         | The Image`s position along the x axis.                      |
+| y         | The Image`s position along the y axis.                      |
+| width     | Th width of the image in pixel.                             |
+| height    | The height of the Image in pixel.                           |
+| scale     | The of the image in Km.                                     |
+| latitude  | The latitude of the position the image is centered around.  |
+| longitude | The longitude of the position the image is centered around. |
+
+## A few Example Files
+
 
 # Supported Satellites.
 
-## Geostaionary Satellites
+## Geostationary Satellites
 
 | Satellite   | natural_color                                                                                                                       | geocolor                                                                                                                       |
 |-------------|-------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
