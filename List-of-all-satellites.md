@@ -22,8 +22,12 @@
 ![caribic](https://user-images.githubusercontent.com/80266866/201498896-5d700ee0-d09c-4b0b-b0ed-52fcd22ad8c4.png)
 ![desert](https://user-images.githubusercontent.com/80266866/201498897-d62af3f4-318f-4c11-80fc-9d91da47911b.png)
 
-
-
-
+# Apod (astronomy picture of the day)
+![apod-fill](https://user-images.githubusercontent.com/53698026/202004493-35607ff6-df58-4d02-a21c-a9b089549d8c.png)
+*Fit: fill*
+![apod-contain](https://user-images.githubusercontent.com/53698026/202005577-d5dcc12a-d709-4fe9-9123-4ccab2c027d2.png)
+*Fit: contain*
+![apod-cover](https://user-images.githubusercontent.com/53698026/202006093-2e6ac6a5-b0ff-4803-89cd-648578a6778a.png)
+*Fit: cover*
 
 
