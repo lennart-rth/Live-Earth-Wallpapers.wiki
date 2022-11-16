@@ -57,7 +57,7 @@ planets:
 | latitude  | The latitude of the position the image is centered around.  |
 | longitude | The longitude of the position the image is centered around. |
 
-### Apod
+### Apod (astronomy picture of the day)
 | name      | description                                                                           |
 |-----------|---------------------------------------------------------------------------------------|
 | x         | The Image`s position along the x axis.                                                |
